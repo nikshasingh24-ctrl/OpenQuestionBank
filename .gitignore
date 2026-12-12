@@ -1,0 +1,28 @@
+﻿# --- copyrighted textbooks and anything generated from them ---
+data/
+*.pdf
+out/
+*.db
+chapters*.txt
+layout*.json
+
+# --- scratch work, experiments, model weights ---
+scratch/
+experiments/
+models/
+
+# --- Python / environment ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- secrets (API keys) ---
+.env
+*.key
+
+# --- editor / OS ---
+.vscode/
+.DS_Store
+Thumbs.db
